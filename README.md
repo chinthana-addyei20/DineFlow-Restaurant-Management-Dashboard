@@ -190,7 +190,7 @@ GET /api/customers?startDate=2026-12-09&endDate=2026-12-01   ->  400 "End date m
 ```
 (The seed data creates orders over the 60 days before you run `npm run db:seed`, so pick dates within that period.)
 
-## Design decisions (good to know for interviews)
+## Design decisions 
 
 - **Status filter meaning:** a status button shows customers who have **at least one order** with that status. The "Orders" and "Last order" columns always show the customer's overall totals.
 - **Date + status are checked on the same order:** the database query is one `orders: { some: { status, createdAt: { gte, lt } } }` condition (a single `EXISTS` in SQL), so a pending order in March does not accidentally match a January filter.

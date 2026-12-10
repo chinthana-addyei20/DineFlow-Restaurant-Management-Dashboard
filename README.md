@@ -2,6 +2,16 @@
 
 A full-stack web app for restaurant staff to sign up, log in and manage customers and their orders.
 
+## Live Demo
+
+**Deployed Application:** https://dine-flow-restaurant-management-dashboard-qhzf80a8c.vercel.app/
+
+**Demo Login:**
+- Email: `demo@dineflow.test`
+- Password: `Demo@1234`
+
+
+
 **Tech stack:** Next.js 15 (App Router) · TypeScript · Tailwind CSS · Next.js API routes · PostgreSQL · Prisma 7 · bcrypt (native `bcrypt` package) · JWT in HTTP-only cookies (`jose`) · Zod validation · Vitest
 
 ## Features
